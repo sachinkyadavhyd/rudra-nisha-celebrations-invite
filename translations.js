@@ -21,7 +21,7 @@ const TRANSLATIONS = {
     groomFull: 'CHI. RUDRA',
     brideFull: 'CHI. NISHA',
     brideParentsLine: 'D/o A.Sau. Swetaben & Shri Sandeepbhai Dinmanishankar Bhatt (Resident of Karambeli)',
-    auspiciousLine: 'Thursday, 11th February 2027 — Join Bhatt Parivar for Ganesh Sthapana, Mandap Muhurt, Pithi, Grahshanti, Rudu Mameru, Ring Ceremony & Sangeet Sandhya.',
+    auspiciousLine: 'Thursday, 11th February 2027 — Join Bhatt Parivar for Mandap Muhurt, Pithi, Grahshanti, Rudu Mameru, Ring Ceremony & Sangeet Sandhya.',
     celebrationsEyebrow: 'Auspicious Ceremonies',
     celebrationsTitle: 'THE CELEBRATIONS',
     swipeEventsHint: 'Swipe sideways · Tap a card to open full view',
@@ -71,7 +71,7 @@ const TRANSLATIONS = {
     groomFull: 'चि. रुद्र',
     brideFull: 'चि. निशा',
     brideParentsLine: 'करमबेली निवासी सौ. श्वेताबेन एवं श्री संदीपभाई दिनमणिशंकर भट्ट की सुपुत्री',
-    auspiciousLine: 'गुरुवार, 11 फरवरी 2027 — गणेश स्थापना, मंडप मुहूर्त, पीठी, ग्रहशांति, रूडू मामेरू, रिंग सेरेमनी एवं संगीत संध्या में भट्ट परिवार की ओर से हार्दिक निमंत्रण।',
+    auspiciousLine: 'गुरुवार, 11 फरवरी 2027 — मंडप मुहूर्त, पीठी, ग्रहशांति, रूडू मामेरू, रिंग सेरेमनी एवं संगीत संध्या में भट्ट परिवार की ओर से हार्दिक निमंत्रण।',
     celebrationsEyebrow: 'मांगलिक प्रसंग',
     celebrationsTitle: 'उत्सव कार्यक्रम',
     swipeEventsHint: 'बाएँ-दाएँ स्वाइप करें · पूरा विवरण देखने के लिए कार्ड पर टैप करें',
@@ -121,7 +121,7 @@ const TRANSLATIONS = {
     groomFull: 'ચિ. રુદ્ર',
     brideFull: 'ચિ. નિશા',
     brideParentsLine: 'કરમબેલે નિવાસી અ.સૌ. સ્વેતાબેન તથા શ્રી સંદીપભાઈ દિનમણીશંકર ભટ્ટ ની સુપુત્રી',
-    auspiciousLine: 'ગુરુવાર તા. ૧૧/૦૨/૨૦૨૭ ના શુભ દિને — ગણેશ સ્થાપના, મંડપ મુહૂર્ત, પીઠી, ગ્રહશાંતિ, રૂડુ મામેરુ, રીંગ સેરેમની અને સંગીત સંધ્યાના પ્રસંગે ભટ્ટ પરિવારનું હ્રદયપૂર્વક આમંત્રણ.',
+    auspiciousLine: 'ગુરુવાર તા. ૧૧/૦૨/૨૦૨૭ ના શુભ દિને — મંડપ મુહૂર્ત, પીઠી, ગ્રહશાંતિ, રૂડુ મામેરુ, રીંગ સેરેમની અને સંગીત સંધ્યાના પ્રસંગે ભટ્ટ પરિવારનું હ્રદયપૂર્વક આમંત્રણ.',
     celebrationsEyebrow: 'સોનેરી અવસરના સોહામણા પ્રસંગો',
     celebrationsTitle: 'માંગલિક પ્રસંગો',
     swipeEventsHint: 'બાજુમાં સ્વાઈપ કરો · પૂરી વિગત માટે કાર્ડ પર ટેપ કરો',
@@ -152,44 +152,6 @@ const TRANSLATIONS = {
 
 // ONLY Thursday, 11th Feb 2027 events (12th Feb events removed as requested)
 const EVENTS_DATA = [
-  {
-    id: 'ganesh-sthapana',
-    art: 'assets/art-pomegranate.png?v=3',
-    artPos: 'pos-right-tall',
-    textAlign: 'align-left',
-    themeBg: 'linear-gradient(155deg, #fff3d6 0%, #fde4b4 55%, #f9d193 100%)',
-    themeBorder: '#b45309',
-    dateNum: '11TH',
-    dateNumHi: '11',
-    dateNumGu: '૧૧',
-    dayLine: {
-      en: 'FEB 2027, THURSDAY',
-      hi: 'फरवरी 2027, गुरुवार',
-      gu: 'ફેબ્રુઆરી ૨૦૨૭, ગુરુવાર'
-    },
-    title: {
-      en: 'GANESH STHAPANA',
-      hi: 'गणेश स्थापना',
-      gu: 'ગણેશ સ્થાપના'
-    },
-    desc: {
-      en: 'Invoking Lord Ganesha’s divine blessings to begin our auspicious celebrations',
-      hi: 'मांगलिक उत्सव के शुभारंभ हेतु विघ्नहर्ता श्री गणेश जी का पावन पूजन',
-      gu: 'સોનેરી અવસરના શુભ આરંભે વિઘ્નહર્તા શ્રી ગણેશજીનું મંગળ સ્થાપન'
-    },
-    time: {
-      en: '10:00 AM onwards',
-      hi: 'प्रातः 10:00 बजे से',
-      gu: 'સવારે ૧૦.૦૦ કલાકે'
-    },
-    venue: {
-      en: 'Crown Palace Resort, Naroli',
-      hi: 'क्राउन पैलेस रिसॉर्ट, नरोली',
-      gu: 'ક્રાઉન પેલેસ રિસોર્ટ, નરોલી'
-    },
-    calStart: '20270211T100000',
-    calEnd: '20270211T103000'
-  },
   {
     id: 'mandap-muhurt',
     art: 'assets/art-pomegranate.png?v=3',

@@ -303,9 +303,9 @@
 
     document.getElementById('main-calendar-btn').href = buildGoogleCalendarUrl(
       'Rudra & Nisha — Celebrations, Ring Ceremony & Sangeet',
-      '20270211T100000',
+      '20270211T103000',
       '20270211T233000',
-      'Ganesh Sthapana: 10:00 AM | Mandap Muhurt: 10:30 AM | Pithi: 11:30 AM | Grahshanti: 12:30 PM | Ring Ceremony: 7:30 PM | Sangeet: 8:00 PM\nBhatt Parivar cordially invites you!'
+      'Mandap Muhurt: 10:30 AM | Pithi: 11:30 AM | Grahshanti: 12:30 PM | Ring Ceremony: 7:30 PM | Sangeet: 8:00 PM\nBhatt Parivar cordially invites you!'
     );
 
     renderShloka(t);
